@@ -1,0 +1,521 @@
+ * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: #2C2C2C;
+            background-color: #f8f6f2;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Header & Navigation */
+        .site-header {
+            padding: 20px 0;
+            border-bottom: 1px solid rgba(44, 44, 44, 0.05);
+            background-color: rgba(248, 246, 242, 0.95);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            font-size: 24px;
+            color: #2C2C2C;
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: #4a7c54;
+        }
+
+        .main-nav a {
+            margin-left: 30px;
+            text-decoration: none;
+            color: #2C2C2C;
+            font-weight: 500;
+            font-size: 15px;
+            transition: color 0.2s ease;
+        }
+
+        .main-nav a:hover {
+            color: #4a7c54;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 80px 0 60px;
+            text-align: center;
+            position: relative;
+        }
+
+        .hero-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            line-height: 1.1;
+            color: #2C2C2C;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        .hero-subtitle {
+            font-size: 1.4rem;
+            color: #666;
+            max-width: 800px;
+            margin: 0 auto 40px;
+            font-weight: 300;
+        }
+
+        .jungle-divider {
+            width: 150px;
+            height: 3px;
+            background: linear-gradient(90deg, #4a7c54, #8db580);
+            margin: 0 auto 60px;
+            border-radius: 2px;
+        }
+
+        /* Story Sections */
+        .story-section {
+            margin-bottom: 100px;
+        }
+
+        .section-header {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            color: #2C2C2C;
+            margin-bottom: 30px;
+            font-weight: 600;
+            line-height: 1.3;
+        }
+
+        .content-container {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+        }
+
+        .text-content {
+            flex: 1;
+        }
+
+        .section-text {
+            font-size: 1.1rem;
+            color: #444;
+            margin-bottom: 20px;
+            line-height: 1.7;
+        }
+
+        .highlight {
+            color: #4a7c54;
+            font-weight: 600;
+        }
+
+        .image-content {
+            flex: 1;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+        }
+
+        .story-img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+
+        .story-img:hover {
+            transform: scale(1.02);
+        }
+
+        /* Superfoods Highlight */
+        .superfoods-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .superfood-item {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.03);
+            transition: all 0.3s ease;
+            border: 1px solid rgba(74, 124, 84, 0.1);
+        }
+
+        .superfood-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+            border-color: rgba(74, 124, 84, 0.3);
+        }
+
+        .superfood-icon {
+            font-size: 2rem;
+            margin-bottom: 10px;
+            color: #4a7c54;
+        }
+
+        .superfood-name {
+            font-weight: 600;
+            color: #2C2C2C;
+        }
+
+        /* Epiphany Section */
+        .epiphany-section {
+            background-color: #4a7c54;
+            color: white;
+            padding: 80px 0;
+            margin: 100px 0;
+            border-radius: 15px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .epiphany-section::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            opacity: 0.1;
+            z-index: 0;
+        }
+
+        .epiphany-content {
+            position: relative;
+            z-index: 1;
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .epiphany-text {
+            font-size: 1.8rem;
+            font-weight: 300;
+            line-height: 1.6;
+            margin-bottom: 30px;
+            font-style: italic;
+        }
+
+        .quote-mark {
+            font-size: 5rem;
+            color: rgba(255, 255, 255, 0.2);
+            font-family: 'Playfair Display', serif;
+            line-height: 0;
+            display: block;
+            margin-bottom: 20px;
+        }
+
+        /* Founder Section */
+        .founder-section {
+            text-align: center;
+            padding: 80px 0 100px;
+        }
+
+        .founder-content {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .founder-quote {
+            font-size: 1.4rem;
+            color: #444;
+            margin-bottom: 40px;
+            font-style: italic;
+            line-height: 1.8;
+        }
+
+        .founder-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: #2C2C2C;
+            margin-top: 30px;
+        }
+
+        .founder-title {
+            color: #4a7c54;
+            font-weight: 500;
+            margin-top: 5px;
+        }
+
+        .signature {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: #2C2C2C;
+            margin-top: 20px;
+        }
+
+        .footer {
+      background: #2b2622;
+      color: #fff;
+      padding: 80px 70px;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
+      gap: 40px;
+    }
+
+    .footer h2 {
+      font-size: 42px;
+      margin-bottom: 20px;
+    }
+
+    .footer p {
+      font-size: 18px;
+      line-height: 1.6;
+      margin-bottom: 24px;
+      color: #e5e5e5;
+    }
+
+    .options label {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+      font-size: 18px;
+      cursor: pointer;
+    }
+
+    .options input {
+      width: 20px;
+      height: 20px;
+    }
+
+    .submit-btn {
+      margin-top: 24px;
+      padding: 14px 28px;
+      border: none;
+      border-radius: 8px;
+      background: #f1e7d8;
+      font-size: 18px;
+      cursor: pointer;
+    }
+
+    .col h4 {
+      font-size: 20px;
+      margin-bottom: 18px;
+    }
+
+    .col ul {
+      list-style: none;
+    }
+
+    .col ul li {
+      margin-bottom: 12px;
+      font-size: 17px;
+      color: #e0e0e0;
+      cursor: pointer;
+    }
+
+    .col ul li:hover {
+      text-decoration: underline;
+    }
+
+    .socials {
+      grid-column: 1 / -1;
+      display: flex;
+      justify-content: flex-end;
+      gap: 14px;
+      margin-top: 30px;
+    }
+
+    .socials span {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: #fff;
+      color: #2b2622;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    @media (max-width: 1024px) {
+      .footer {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .socials {
+        justify-content: center;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .footer {
+        grid-template-columns: 1fr;
+      }
+
+      .footer h2 {
+        font-size: 32px;
+      }
+    }
+
+    /* Navbar */
+.navbar {
+  background: #fff;
+  padding: 15px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+.logo {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+/* Center Menu */
+.menu {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+/* Links */
+.menu a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+}
+
+/* Dropdown */
+.dropdown {
+  position: relative;
+}
+
+.dropdown-btn {
+  background: none;
+  border: none;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* Dropdown Content */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 35px;
+  left: 0;
+  background: #fff;
+  min-width: 180px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.dropdown-content a {
+  display: block;
+  padding: 12px 16px;
+  color: #000;
+}
+
+.dropdown-content a:hover {
+  background: #f2f2f2;
+}
+
+/* Show dropdown */
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* Right Section */
+.right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.right a {
+  text-decoration: none;
+  color: #000;
+}
+
+.shop-btn {
+  background: #111;
+  color: #fff;
+  padding: 8px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+    .hero-content {
+      max-width: 600px;
+    }
+
+    .hero-content h1 {
+      font-size: 64px;
+      line-height: 1.1;
+      font-weight: 800;
+      color: #2f2a1f;
+      margin-bottom: 24px;
+    }
+
+    .hero-content p {
+      font-size: 18px;
+      color: #4a4437;
+      margin-bottom: 32px;
+      line-height: 1.6;
+    }
+
+    .hero-content button {
+      background-color: #2f2a1f;
+      color: #fff;
+      border: none;
+      padding: 14px 28px;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .hero-content button:hover {
+      opacity: 0.9;
+    }
+
+    .hero-image {
+      position: relative;
+      max-width: 520px;
+    }
+
+    .hero-image img {
+      width: 100%;
+      display: block;
+    }
+
+    @media (max-width: 1024px) {
+      .hero {
+        flex-direction: column;
+        padding: 60px 40px;
+        text-align: center;
+      }
+
+      .hero-content h1 {
+        font-size: 48px;
+      }
+    }
